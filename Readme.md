@@ -1,4 +1,4 @@
-# Taller Aspirantes — Registro de Aspirantes (Laboratorio #3)
+<img width="1360" height="689" alt="taller_aspirante_formulario1" src="https://github.com/user-attachments/assets/14fd02dc-69f1-43a9-8dfa-640eaf12fe11" /># Taller Aspirantes — Registro de Aspirantes (Laboratorio #3)
 
 Formulario web de registro de aspirantes desarrollado con **PHP, HTML5 y Bootstrap 5.3.8**
 para el curso de Desarrollo Web de la Universidad Tecnológica de Panamá (UTP).
@@ -58,7 +58,8 @@ A continuación se muestra el funcionamiento del formulario y su validación en 
 
 | Formulario de Registro (index.php) | Procesamiento Exitoso (procesar.php) |
 | :---: | :---: |
-| ![Formulario de Registro](img/taller_formulario1.png) | ![Procesamiento Exitoso](img/taller_resultado2.png) |
+| ![Formulario de Registro](<img width="1360" height="689" alt="taller_aspirante_formulario1" src="https://github.com/user-attachments/assets/0e3bd4bd-43bb-41ab-b233-9150cb6914e7" />)
+ | ![Procesamiento Exitoso](img/taller_resultado2.png) |
 | *Interfaz principal con los campos requeridos y diseño Bootstrap 5.* | *Vista posterior al envío exitoso, mostrando los datos normalizados y la fotografía.* |
 
 
