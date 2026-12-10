@@ -74,7 +74,7 @@ Taller_Aspirante/
 │
 ├── img/
 │   ├── formulario1.png
-│   └── img/formulario2.png
+│   └── formulario2.png
 │
 ├── .gitignore
 ├── index.php
