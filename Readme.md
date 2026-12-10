@@ -58,7 +58,7 @@ A continuación se muestra el funcionamiento del formulario y su validación en 
 
 | Formulario de Registro (index.php) | Procesamiento Exitoso (procesar.php) |
 | :---: | :---: |
-| ![Formulario de Registro](img/taller_aspirante_formulario1.png) | ![Procesamiento Exitoso](img/taller_aspirante_formulario2.png) |
+| ![Formulario de Registro](img/formulario1.png) | ![Procesamiento Exitoso](img/formulario2.png) |
 | *Interfaz principal con los campos requeridos y diseño Bootstrap 5.* | *Vista posterior al envío exitoso, mostrando los datos normalizados y la fotografía.* |
 
 
