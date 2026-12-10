@@ -74,7 +74,7 @@ Taller_Aspirante/
 │
 ├── img/
 │   ├── formulario1.png
-│   └── taller_resultado2.png
+│   └── img/formulario2.png
 │
 ├── .gitignore
 ├── index.php
@@ -162,7 +162,7 @@ Interfaz principal para ingresar los datos personales y seleccionar la fotograf�
 
 Resultado del envío del formulario, con los datos procesados y la fotografía correspondiente.
 
-![Procesamiento exitoso](img/taller_resultado2.png)
+![Procesamiento exitoso](img/formulario2.png)
 
 ## Información académica
 
